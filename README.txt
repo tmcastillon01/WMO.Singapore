@@ -1,4 +1,4 @@
-Timothy Castillon – WMO Assistant Project Communication Officer (P-1) application site
+Timothy Castillon – WMO Assistant Project Communication Officer application site
 
 Upload the contents of this folder to your host (e.g. GitHub Pages) keeping this structure:
 
@@ -18,10 +18,9 @@ Upload the contents of this folder to your host (e.g. GitHub Pages) keeping this
 
 Notes
 - All links are relative, so the site also works when opened locally from the folder.
-- Role: Assistant Project Communication Officer, P-1, WMO Regional Office for Asia and the South-West Pacific, Singapore (Job ID 37957).
+- Role: Assistant Project Communication Officer, WMO Regional Office for Asia and the South-West Pacific, Singapore (Job ID 37957).
 - Every sample page lists its sources with links to the public WMO pages used (CREWS Cambodia and Lao PDR 2.0, ESCAP/WMO Typhoon Committee). Check the links before you publish.
 - The sample work is independent mock work built from public WMO pages. It is not official WMO, CREWS, ESCAP or Adaptation Fund material, and WMO has not reviewed it.
 - Tracker rows and the seasonal rainfall outlook in Output 04 use synthetic numbers and are labelled as such.
 - Co-branding lockup order and boilerplate in Output 02 are drafts. Confirm them against the current WMO Visual Identity Guidelines.
-- The copy protection on the sample pages is a deterrent only. It does not stop screenshots or a determined person. index.html has no copy protection so recruiters can copy your contact details.
-- If you rename a file, update the links in index.html and in the nav and hub of the sample pages.
+- The copy protection on the sample pages is a deterrent only. It does not stop screenshots or a determined person. index.html has no copy protection so recruiters can copy your contact detail
